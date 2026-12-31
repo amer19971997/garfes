@@ -15,8 +15,9 @@ jobs:
         with:
           java-version: '17'
           distribution: 'temurin'
+          run: chmod +x gradlew 
       - name: Grant execute permission for gradlew
-        run: 
+      
       - name: Build debug APK with Gradle
         run: ./gradlew assembleDebug
       - name: Upload APK
